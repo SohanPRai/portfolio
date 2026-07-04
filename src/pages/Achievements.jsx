@@ -25,7 +25,7 @@ const certificatesData = [
     category: 'Hackathon',
     year: '2025',
     img: skillathonImg,
-    desc: 'Participated in the Bengaluru Skillathon 2025 Finals after qualifying through multiple evaluation rounds. Worked with a team to design and present an innovative solution for a real-world problem, strengthening my problem-solving, collaboration, and presentation skills.',
+    desc: 'Qualified as a finalist in the Bengaluru Skillathon 2025. Collaborated with a team to design and present a technical solution for real-world issues, demonstrating teamwork and problem-solving.',
     type: 'Competition Finalist Certificate',
     featured: true
   },
@@ -34,9 +34,9 @@ const certificatesData = [
     title: 'Athernex Hackathon',
     org: 'Athernex',
     category: 'Hackathon',
-    year: '2024',
+    year: '2026',
     img: athernexImg,
-    desc: 'Participated in the Athernex Hackathon organized by leading engineering institutions. Collaborated with teammates to develop a practical solution within a limited timeframe while improving teamwork, creativity, and rapid development skills.',
+    desc: 'Participated in the Athernex Hackathon, collaborating with a team to develop an innovative solution within the event timeline.',
     type: 'Participation Certificate',
     featured: false
   },
@@ -45,9 +45,9 @@ const certificatesData = [
     title: 'Introduction to Unix',
     org: 'Infosys Springboard',
     category: 'Infosys Springboard',
-    year: '2024',
+    year: '2025',
     img: unixImg,
-    desc: 'Completed an introductory course covering Unix fundamentals, including command-line navigation, file management, permissions, and shell basics. Built a solid foundation for working in Linux-based development environments.',
+    desc: 'Completed Unix training through Infosys Springboard, covering core commands, file management, permissions, and terminal basics.',
     type: 'Course Certificate',
     featured: false
   },
@@ -56,9 +56,9 @@ const certificatesData = [
     title: 'Linux for Beginners',
     org: 'Infosys Springboard',
     category: 'Infosys Springboard',
-    year: '2024',
+    year: '2025',
     img: linuxBeginnersImg,
-    desc: 'Successfully completed a course covering essential Linux concepts such as terminal usage, filesystem navigation, package management, user administration, and everyday system operations used in software development.',
+    desc: 'Completed Linux training focused on core system concepts, directory navigation, package managers, and command-line interfaces.',
     type: 'Course Certificate',
     featured: false
   },
@@ -67,9 +67,9 @@ const certificatesData = [
     title: 'Linux Bash Scripting Training',
     org: 'Infosys Springboard',
     category: 'Infosys Springboard',
-    year: '2024',
+    year: '2025',
     img: linuxBashImg,
-    desc: 'Completed hands-on training in Bash scripting, learning variables, loops, conditions, functions, and automation techniques used to simplify repetitive development and system administration tasks.',
+    desc: 'Completed Linux Bash Scripting training through Infosys Springboard, learning shell scripting fundamentals and Linux command-line operations.',
     type: 'Course Certificate',
     featured: false
   },
@@ -78,9 +78,9 @@ const certificatesData = [
     title: 'TechA Linux Programming Foundation',
     org: 'Infosys Springboard',
     category: 'Infosys Springboard',
-    year: '2024',
+    year: '2025',
     img: linuxFoundationImg,
-    desc: 'Completed foundational Linux programming training covering operating system concepts, command-line tools, scripting, and development workflows. Strengthened practical Linux skills required for backend and cloud environments.',
+    desc: 'Completed foundational Linux programming training covering OS principles, system commands, and scripting workflows.',
     type: 'Course Certificate',
     featured: false
   },
@@ -91,7 +91,7 @@ const certificatesData = [
     category: 'Coursera',
     year: '2024',
     img: windowsForensicsImg,
-    desc: 'Completed a Coursera course focused on Windows operating system forensics. Learned techniques for analyzing system artifacts, user activity, and digital evidence commonly used in cybersecurity investigations.',
+    desc: 'Completed a course on Windows operating system forensics, learning techniques for analyzing system artifacts and digital evidence.',
     type: 'Course Certificate',
     featured: false
   }
