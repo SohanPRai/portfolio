@@ -256,7 +256,9 @@ function Home() {
             </button>
             <button
               ref={addToHeroButtons}
-              onClick={() => navigate('/contact')}
+              onClick={() => {
+                document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })
+              }}
               className="group relative w-full md:w-auto text-xs font-bold tracking-widest uppercase px-6 py-3.5 rounded-full border border-gray-400 text-gray-300 hover:border-purple-400 hover:text-white hover:scale-105 hover:shadow-[0_0_20px_rgba(168,85,247,0.45)] transition-all duration-300 cursor-pointer text-center overflow-hidden"
             >
               <span className="absolute inset-0 bg-gradient-to-r from-transparent via-purple-500/15 to-transparent translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-[1200ms] ease-in-out" />
@@ -308,7 +310,8 @@ function Home() {
             {/* About Me Card */}
             <div
               ref={addToCardRefs}
-              className="group relative bg-white border border-gray-100/60 p-8 rounded-[24px] shadow-sm hover:shadow-[0_20px_50px_rgba(0,0,0,0.06)] hover:border-purple-400/30 hover:-translate-y-[6px] transition-all duration-[250ms] ease-out cursor-default select-none overflow-hidden"
+              onClick={() => navigate('/about')}
+              className="group relative bg-white border border-gray-100/60 p-8 rounded-[24px] shadow-sm hover:shadow-[0_20px_50px_rgba(0,0,0,0.06)] hover:border-purple-400/30 hover:-translate-y-[6px] transition-all duration-[250ms] ease-out cursor-pointer select-none overflow-hidden"
             >
               {/* Subtle developer-themed SVG background pattern */}
               <svg className="absolute inset-0 w-full h-full text-purple-600/2 pointer-events-none z-0" fill="currentColor">
@@ -354,6 +357,10 @@ function Home() {
                       My goal is to become a highly skilled Full-Stack Developer who builds products that create real impact.
                     </p>
                   </div>
+
+                  <span className="text-xs font-bold text-[#4285F4] hover:text-[#3367d6] flex items-center gap-1.5 cursor-pointer transition-colors duration-200 mb-6 group-hover:underline">
+                    Read More About Me →
+                  </span>
 
                   {/* 3 Badges */}
                   <div className="flex flex-wrap gap-2.5 justify-center md:justify-start">
