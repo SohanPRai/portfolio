@@ -89,7 +89,7 @@ const certificatesData = [
     title: 'Windows OS Forensics',
     org: 'Coursera',
     category: 'Coursera',
-    year: '2024',
+    year: '2025',
     img: windowsForensicsImg,
     desc: 'Completed a course on Windows operating system forensics, learning techniques for analyzing system artifacts and digital evidence.',
     type: 'Course Certificate',
