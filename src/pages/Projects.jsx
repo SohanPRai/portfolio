@@ -64,8 +64,8 @@ function Projects() {
       category: 'Personal Portfolio',
       tech: ['React', 'Tailwind CSS', 'GSAP', 'JavaScript', 'Vercel'],
       desc: 'A premium developer portfolio built from scratch using React and GSAP. The portfolio showcases my projects, education, achievements, and technical skills while featuring custom page transitions, responsive layouts, and modern UI animations.',
-      github: 'https://github.com/SohanPRai',
-      demo: 'https://sohanprai.vercel.app',
+      github: 'https://github.com/SohanPRai/portfolio',
+      demo: 'https://portfolio-sohanprais-projects.vercel.app/',
       illustration: (
         <svg viewBox="0 0 100 60" className="w-full h-full text-blue-600/10" fill="currentColor">
           <rect width="100%" height="60" fill="#f8fafc" />
