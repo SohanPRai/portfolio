@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body {
+    @apply bg-white text-black antialiased font-sans;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { filter: drop-shadow(0 0 3px rgba(168,85,247,0.15)); }
+  50% { filter: drop-shadow(0 0 12px rgba(168,85,247,0.45)); }
+}
+
+@keyframes shimmerBar {
+  0% { transform: translateX(-150%); }
+  25%, 100% { transform: translateX(250%); }
+}
+
+@keyframes sway {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  50% { transform: translate(6px, -8px) rotate(-3deg); }
+}
+
+.animate-float {
+  animation: float 5s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 4s ease-in-out infinite;
+}
+
+.animate-shimmer-bar {
+  animation: shimmerBar 8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.animate-sway {
+  animation: sway 7s ease-in-out infinite;
+}
+
+@keyframes floatChar {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+@keyframes fadeInRight {
+  from { opacity: 0; transform: translateX(15px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.animate-char-fade-in {
+  animation: fadeInRight 0.8s ease-out forwards;
+}
+
+.animate-char-float {
+  animation: floatChar 4s ease-in-out infinite;
+}
